@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Void Cartographer — Scan Worlds, Land the Rover, Recover the Star Relic</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #050914; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Void Cartographer: pilot a survey ship across a star sector. Fly with WASD, boost with Shift, hold E to scan planets into your discovery log, press L to land the MULE rover and sample a world's surface, recover the hidden Star Relic, dodge asteroids, radiation storms and pirate drones, work guild contracts, dock at the home station to repair and upgrade, and chart every world to complete the Grand Survey."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
